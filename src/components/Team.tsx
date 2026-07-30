@@ -2,13 +2,11 @@ import { motion } from 'motion/react';
 import { Github, Linkedin, Mail, Sparkles, User } from 'lucide-react';
 import sandeepImg from '../assets/team/sandeep.jpg';
 import anmolImg from '../assets/team/anmol.jpg';
-import nabinImg from '../assets/team/nabin.jpg';
 import aarshiImg from '../assets/team/aarshi.jpg';
 import sushantImg from '../assets/team/shushant.jpg';
 import bidhaImg from '../assets/team/bidha.jpg';
 import nehaImg from '../assets/team/neha.jpg';
 import tashiImg from '../assets/team/tashi.jpg';
-import sanjanaImg from '../assets/team/sanjana.jpg';
 import bigyanImg from '../assets/team/bigyan.jpg';
 import rohanImg from '../assets/team/rohan.jpg';
 import shaishabImg from '../assets/team/saisab.jpg';
@@ -47,7 +45,7 @@ const teamData: Group[] = [
   {
     title: 'LEAD (OPERATION)',
     members: [
-      { name: 'Rohan Bhandari', role: 'Operations Lead', github: 'https://github.com/rohan-khadka', linkedin: 'https://www.linkedin.com/in/rohan-khadka', image: rohanImg },
+      { name: 'Rohan Bhandari', role: 'Operations Lead', github: 'https://github.com/', linkedin: 'https://www.linkedin.com/in/rohan-bhandari-39448b3b3', image: rohanImg },
     ],
   },
   {
@@ -56,7 +54,6 @@ const teamData: Group[] = [
       {
         name: 'Sandeep Regmi', role: 'Technical Lead', image: sandeepImg, github: 'https://github.com/sandeepregmi1', linkedin: 'https://www.linkedin.com/in/sandeep-regmi-b77a54212',
       },
-      // { name: 'Nabin Purbey', role: 'Technical Lead', image: nabinImg, github: 'https://github.com/nabinpurbey03', linkedin: 'https://www.linkedin.com/in/nabin-purbey-devops/' },
     ],
   },
   {
