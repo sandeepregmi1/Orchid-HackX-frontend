@@ -52,7 +52,7 @@ const teamData: Group[] = [
     title: 'IT Team',
     members: [
       {
-        name: 'Sandeep Regmi', role: 'Technical Lead', image: sandeepImg, github: 'https://github.com/sandeepregmi1', linkedin: 'https://www.linkedin.com/in/sandeep-regmi-b77a54212',
+        name: 'Sandeep Regmii', role: 'Technical Lead', image: sandeepImg, github: 'https://github.com/sandeepregmi1', linkedin: 'https://www.linkedin.com/in/sandeep-regmi-b77a54212',
       },
     ],
   },
